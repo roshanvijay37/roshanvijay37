@@ -1,8 +1,8 @@
 # Roshan Vijay
 
-I'm a .NET and React developer from Karnataka, India. At work I build web APIs, SQL Server databases and the React screens on top of them.
+I'm a Java and React developer from Karnataka, India. At work I build web APIs, SQL Server databases and the React screens on top of them.
 
-**Work stack:** C#, .NET Core, ASP.NET Core, Entity Framework, SQL Server, React, Azure, AWS
+**Work stack:** Java, Spring Boot, Hibernate, SQL Server, React, Azure, AWS
 
 ## My own products
 
